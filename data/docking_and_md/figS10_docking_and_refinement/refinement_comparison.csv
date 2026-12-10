@@ -1,0 +1,7 @@
+pose,class,run,rb_score,rb_PAS,rb_motif,rb_iface,rb_minD,ref_score,ref_BSA,ref_PAS,ref_pasA,ref_pasB,ref_motif,ref_iface,ref_viface,ref_minD,ref_severe
+run_rank001_best_pas_rigidbody_7,best_pas,run_rank001,-17.14,23,73.97,23,2.93,-113.459,2173.030,20,10,10,73.49,20,23,2.602,0
+run_rank001_best_site_rigidbody_113,best_site,run_rank001,-11.3,0,13.37,11,2.9,-83.874,1068.180,0,0,0,14.12,12,9,2.63,0
+run_rank002_best_pas_rigidbody_561,best_pas,run_rank002,-17.37,21,66.51,21,2.67,-31.622,907.100,6,2,4,68.02,6,12,2.542,0
+run_rank002_best_site_rigidbody_68,best_site,run_rank002,-12.84,0,13.62,17,2.77,-38.615,1333.260,0,0,0,13.82,15,16,2.728,0
+run_rank003_best_pas_rigidbody_707,best_pas,run_rank003,-10.3,18,61.62,18,2.66,-85.580,1636.430,15,9,6,63.21,15,16,2.56,0
+run_rank003_best_site_rigidbody_36,best_site,run_rank003,-11.93,0,13.76,10,2.87,-62.177,953.547,0,0,0,14.01,11,9,2.58,0

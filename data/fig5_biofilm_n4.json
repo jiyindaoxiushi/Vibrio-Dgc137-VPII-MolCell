@@ -1,0 +1,1875 @@
+{
+  "fig5b_4h": {
+    "anova": {
+      "F": 14.844,
+      "df1": 7,
+      "df2": 24,
+      "ms_within": 0.837093,
+      "p_value": 2.491112297662853e-07
+    },
+    "prism_anova_table": [],
+    "groups": [
+      {
+        "construct": "pBBR1-EV",
+        "species": "Empty vector",
+        "carrier": "Control (empty vector)",
+        "dgc137_aa_id_pct": null,
+        "replicates_n4": [
+          0.72897,
+          0.802637,
+          0.824117,
+          0.816741
+        ],
+        "mean": 0.7931,
+        "sd": 0.0437,
+        "fold_vs_ev": 1.0,
+        "t_val": 0.0,
+        "p_adj": 1.0,
+        "sig_vs_ev": "ref",
+        "p_adj_str": "1.0 (ref)"
+      },
+      {
+        "construct": "SCSIO 43097",
+        "species": "Vibrio alginolyticus",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 100.0,
+        "replicates_n4": [
+          2.909694,
+          2.807957,
+          2.948841,
+          3.041743
+        ],
+        "mean": 2.9271,
+        "sd": 0.0968,
+        "fold_vs_ev": 3.691,
+        "t_val": 3.2985,
+        "p_adj": 0.016872143236889015,
+        "sig_vs_ev": "*",
+        "p_adj_str": "0.0169"
+      },
+      {
+        "construct": "YA00222090-VCH",
+        "species": "Vibrio cholerae",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 99.3,
+        "replicates_n4": [
+          4.870631,
+          3.689641,
+          3.495261,
+          6.849869
+        ],
+        "mean": 4.7264,
+        "sd": 1.5406,
+        "fold_vs_ev": 5.959,
+        "t_val": 6.0796,
+        "p_adj": 1.819245875966935e-05,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      },
+      {
+        "construct": "ANC4-19",
+        "species": "Vibrio alginolyticus",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 97.7,
+        "replicates_n4": [
+          3.919079,
+          6.673198,
+          6.274201,
+          7.42264
+        ],
+        "mean": 6.0723,
+        "sd": 1.5124,
+        "fold_vs_ev": 7.656,
+        "t_val": 8.1601,
+        "p_adj": 1.4792814950759237e-07,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      },
+      {
+        "construct": "HS-180-2",
+        "species": "Vibrio diabolicus",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 95.0,
+        "replicates_n4": [
+          4.452398,
+          4.239745,
+          3.978104,
+          5.697101
+        ],
+        "mean": 4.5918,
+        "sd": 0.7619,
+        "fold_vs_ev": 5.79,
+        "t_val": 5.8717,
+        "p_adj": 3.0212015940556114e-05,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      },
+      {
+        "construct": "PHLUSAVBR00073",
+        "species": "Vibrio parahaemolyticus",
+        "carrier": "cdr-site island",
+        "dgc137_aa_id_pct": 84.4,
+        "replicates_n4": [
+          4.836915,
+          5.165008,
+          5.512862,
+          6.640255
+        ],
+        "mean": 5.5388,
+        "sd": 0.7845,
+        "fold_vs_ev": 6.984,
+        "t_val": 7.3354,
+        "p_adj": 9.356946308880509e-07,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      },
+      {
+        "construct": "20-VB00007",
+        "species": "Vibrio parahaemolyticus",
+        "carrier": "tyrR-site super-integron",
+        "dgc137_aa_id_pct": 77.1,
+        "replicates_n4": [
+          1.913878,
+          2.333405,
+          2.572939,
+          2.930738
+        ],
+        "mean": 2.4377,
+        "sd": 0.4269,
+        "fold_vs_ev": 3.074,
+        "t_val": 2.5421,
+        "p_adj": 0.08847008744423657,
+        "sig_vs_ev": "ns",
+        "p_adj_str": "0.0885"
+      },
+      {
+        "construct": "K01M1",
+        "species": "Vibrio alginolyticus",
+        "carrier": "tyrR-site super-integron",
+        "dgc137_aa_id_pct": 76.7,
+        "replicates_n4": [
+          3.9156,
+          5.489583,
+          3.89979,
+          5.036467
+        ],
+        "mean": 4.5854,
+        "sd": 0.8041,
+        "fold_vs_ev": 5.781,
+        "t_val": 5.8617,
+        "p_adj": 3.09619042777598e-05,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      }
+    ]
+  },
+  "fig5b_6h": {
+    "anova": {
+      "F": 13.2475,
+      "df1": 7,
+      "df2": 24,
+      "ms_within": 2.905137,
+      "p_value": 7.094583815154479e-07
+    },
+    "prism_anova_table": [
+      [
+        "Table Analyzed",
+        "6-h heterologous dgc137 biofilm complementation in Va43097 Δdgc137",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Data sets analyzed",
+        "A-H",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Distribution assumption",
+        "Normal (Gaussian)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "ANOVA summary",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  F",
+        "13.25",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  P value",
+        "<0.0001",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  P value summary",
+        "****",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  Significant diff. among means (P < 0.05)?",
+        "Yes",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  R squared",
+        "0.7944",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Brown-Forsythe test",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  F (DFn, DFd)",
+        "0.9898 (7, 24)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  P value",
+        "0.4619",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  P value summary",
+        "ns",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  Are SDs significantly different (P < 0.05)?",
+        "No",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Bartlett's test",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  Bartlett's statistic (corrected)",
+        "22.80",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  P value",
+        "0.0018",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  P value summary",
+        "**",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  Are SDs significantly different (P < 0.05)?",
+        "Yes",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "ANOVA table",
+        "SS",
+        "DF",
+        "MS",
+        "F (DFn, DFd)",
+        "P value"
+      ],
+      [
+        "  Treatment (between columns)",
+        "269.4",
+        "7",
+        "38.49",
+        "F (7, 24) = 13.25",
+        "P<0.0001"
+      ],
+      [
+        "  Residual (within columns)",
+        "69.72",
+        "24",
+        "2.905",
+        "",
+        ""
+      ],
+      [
+        "  Total",
+        "339.1",
+        "31",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Data summary",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  Number of treatments (columns)",
+        "8",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "  Number of values (total)",
+        "32",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "groups": [
+      {
+        "construct": "pBBR1-EV",
+        "species": "Empty vector",
+        "carrier": "Control (empty vector)",
+        "dgc137_aa_id_pct": null,
+        "replicates_n4": [
+          1.282885548,
+          1.181555893,
+          1.044183603,
+          1.155554416
+        ],
+        "mean": 1.166,
+        "sd": 0.0981,
+        "fold_vs_ev": 1.0,
+        "t_val": 0.0,
+        "p_adj": 1.0,
+        "sig_vs_ev": "ref",
+        "p_adj_str": "1.0 (ref)"
+      },
+      {
+        "construct": "SCSIO 43097",
+        "species": "Vibrio alginolyticus",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 100.0,
+        "replicates_n4": [
+          3.519478733,
+          3.949873153,
+          3.383928495,
+          3.505547113
+        ],
+        "mean": 3.5897,
+        "sd": 0.2477,
+        "fold_vs_ev": 3.079,
+        "t_val": 2.011,
+        "p_adj": 0.2408303188794494,
+        "sig_vs_ev": "ns",
+        "p_adj_str": "0.2408"
+      },
+      {
+        "construct": "YA00222090-VCH",
+        "species": "Vibrio cholerae",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 99.3,
+        "replicates_n4": [
+          10.44678909,
+          6.779354401,
+          6.043095837,
+          5.33469516
+        ],
+        "mean": 7.151,
+        "sd": 2.275,
+        "fold_vs_ev": 6.133,
+        "t_val": 4.9658,
+        "p_adj": 0.00028503422279868573,
+        "sig_vs_ev": "***",
+        "p_adj_str": "0.0003"
+      },
+      {
+        "construct": "ANC4-19",
+        "species": "Vibrio alginolyticus",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 97.7,
+        "replicates_n4": [
+          12.50862234,
+          10.80041797,
+          7.65251,
+          9.739767405
+        ],
+        "mean": 10.1753,
+        "sd": 2.0322,
+        "fold_vs_ev": 8.726,
+        "t_val": 7.4752,
+        "p_adj": 6.802679298756331e-07,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      },
+      {
+        "construct": "HS-180-2",
+        "species": "Vibrio diabolicus",
+        "carrier": "trmA-site island",
+        "dgc137_aa_id_pct": 95.0,
+        "replicates_n4": [
+          7.439926397,
+          8.113066046,
+          6.092404562,
+          5.462402876
+        ],
+        "mean": 6.7769,
+        "sd": 1.214,
+        "fold_vs_ev": 5.812,
+        "t_val": 4.6555,
+        "p_adj": 0.00061865940808703,
+        "sig_vs_ev": "***",
+        "p_adj_str": "0.0006"
+      },
+      {
+        "construct": "PHLUSAVBR00073",
+        "species": "Vibrio parahaemolyticus",
+        "carrier": "cdr-site island",
+        "dgc137_aa_id_pct": 84.4,
+        "replicates_n4": [
+          6.784021027,
+          4.266339052,
+          9.520060169,
+          6.70076253
+        ],
+        "mean": 6.8178,
+        "sd": 2.1469,
+        "fold_vs_ev": 5.847,
+        "t_val": 4.6894,
+        "p_adj": 0.0005684737336967283,
+        "sig_vs_ev": "***",
+        "p_adj_str": "0.0006"
+      },
+      {
+        "construct": "20-VB00007",
+        "species": "Vibrio parahaemolyticus",
+        "carrier": "tyrR-site super-integron",
+        "dgc137_aa_id_pct": 77.1,
+        "replicates_n4": [
+          11.21776295,
+          12.43549709,
+          6.980124813,
+          11.3900011
+        ],
+        "mean": 10.5058,
+        "sd": 2.4113,
+        "fold_vs_ev": 9.01,
+        "t_val": 7.7494,
+        "p_adj": 3.6660696567381024e-07,
+        "sig_vs_ev": "****",
+        "p_adj_str": "<0.0001"
+      },
+      {
+        "construct": "K01M1",
+        "species": "Vibrio alginolyticus",
+        "carrier": "tyrR-site super-integron",
+        "dgc137_aa_id_pct": 76.7,
+        "replicates_n4": [
+          8.680451098,
+          5.705138889,
+          6.389639406,
+          8.106484184
+        ],
+        "mean": 7.2204,
+        "sd": 1.4027,
+        "fold_vs_ev": 6.192,
+        "t_val": 5.0234,
+        "p_adj": 0.00024685430968962585,
+        "sig_vs_ev": "***",
+        "p_adj_str": "0.0002"
+      }
+    ]
+  },
+  "fig5d_3h_n4": [
+    {
+      "order_idx": 0,
+      "prism_label": "V. mediterranei 5DT1",
+      "strain_id": "5DT-1",
+      "tip_id": "LOCAL__5DT-1",
+      "species": "Vibrio mediterranei",
+      "vpsr_pid": 66.89,
+      "vpsr_iface_ident_23": 14,
+      "vpsr_iface_sim_23": 21,
+      "ev_reps_n4": [
+        2.147,
+        1.993,
+        2.0605,
+        2.068
+      ],
+      "dgc137_reps_n4": [
+        3.4165,
+        2.6815,
+        2.9415,
+        2.811
+      ],
+      "ev_mean": 2.0671,
+      "ev_sd": 0.063,
+      "dgc137_mean": 2.9626,
+      "dgc137_sd": 0.3207,
+      "fold": 1.433,
+      "t_val": 4.924,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 5.494574082022553e-05,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 1,
+      "prism_label": "V. proteolyticus 2AC32",
+      "strain_id": "2AC-3-2",
+      "tip_id": "LOCAL__2AC-3-2",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.164,
+        2.228,
+        2.1735,
+        2.262
+      ],
+      "dgc137_reps_n4": [
+        4.125,
+        3.794,
+        4.222,
+        4.2265
+      ],
+      "ev_mean": 2.2069,
+      "ev_sd": 0.0463,
+      "dgc137_mean": 4.0919,
+      "dgc137_sd": 0.204,
+      "fold": 1.854,
+      "t_val": 10.364,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 7.420683860794219e-17,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 2,
+      "prism_label": "V. proteolyticus 2AC331",
+      "strain_id": "2AC-3-3-1",
+      "tip_id": "LOCAL__2AC-3-3-1",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.854,
+        2.4205,
+        2.48,
+        2.3625
+      ],
+      "dgc137_reps_n4": [
+        4.2205,
+        4.9615,
+        4.484,
+        4.53
+      ],
+      "ev_mean": 2.2793,
+      "ev_sd": 0.2875,
+      "dgc137_mean": 4.549,
+      "dgc137_sd": 0.3069,
+      "fold": 1.996,
+      "t_val": 12.48,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 8.844290008393245e-22,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 3,
+      "prism_label": "V. proteolyticus 2AC343",
+      "strain_id": "2AC-3-4-3",
+      "tip_id": "LOCAL__2AC-3-4-3",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.4155,
+        3.0385,
+        2.919,
+        2.805
+      ],
+      "dgc137_reps_n4": [
+        3.93,
+        4.2945,
+        4.0135,
+        4.051
+      ],
+      "ev_mean": 2.7945,
+      "ev_sd": 0.2701,
+      "dgc137_mean": 4.0723,
+      "dgc137_sd": 0.1566,
+      "fold": 1.457,
+      "t_val": 7.026,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 3.1434088995749636e-09,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 4,
+      "prism_label": "V. proteolyticus 2AC351",
+      "strain_id": "2AC-3-5-1",
+      "tip_id": "LOCAL__2AC-3-5-1",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.121,
+        2.073,
+        2.165,
+        2.2955
+      ],
+      "dgc137_reps_n4": [
+        2.6295,
+        2.4625,
+        2.517,
+        2.7325
+      ],
+      "ev_mean": 2.1636,
+      "ev_sd": 0.0956,
+      "dgc137_mean": 2.5854,
+      "dgc137_sd": 0.1202,
+      "fold": 1.195,
+      "t_val": 2.319,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 0.34698835058615074,
+      "p_sidak_str": "0.3470",
+      "sig": "ns"
+    },
+    {
+      "order_idx": 5,
+      "prism_label": "V. proteolyticus 2DC621",
+      "strain_id": "2DC-6-2-1",
+      "tip_id": "LOCAL__2DC-6-2-1",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.6555,
+        2.8135,
+        2.9935,
+        3.039
+      ],
+      "dgc137_reps_n4": [
+        3.6935,
+        3.8905,
+        4.1395,
+        3.9935
+      ],
+      "ev_mean": 2.8754,
+      "ev_sd": 0.176,
+      "dgc137_mean": 3.9292,
+      "dgc137_sd": 0.1875,
+      "fold": 1.367,
+      "t_val": 5.795,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 1.1756679861630017e-06,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 6,
+      "prism_label": "V. proteolyticus 5DT3",
+      "strain_id": "5DT-3",
+      "tip_id": "LOCAL__5DT-3",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.2785,
+        2.6245,
+        2.604,
+        2.384
+      ],
+      "dgc137_reps_n4": [
+        9.4095,
+        9.005,
+        10.2235,
+        9.664
+      ],
+      "ev_mean": 2.4728,
+      "ev_sd": 0.1692,
+      "dgc137_mean": 9.5755,
+      "dgc137_sd": 0.5102,
+      "fold": 3.872,
+      "t_val": 39.054,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 1.5009369185902502e-66,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 7,
+      "prism_label": "V. harveyi 1DC34",
+      "strain_id": "1DC-3-4",
+      "tip_id": "LOCAL__1DC-3-4",
+      "species": "Vibrio harveyi",
+      "vpsr_pid": 96.62,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.956,
+        2.808,
+        2.9865,
+        2.641
+      ],
+      "dgc137_reps_n4": [
+        4.2645,
+        4.8805,
+        5.219,
+        5.3585
+      ],
+      "ev_mean": 2.8479,
+      "ev_sd": 0.1584,
+      "dgc137_mean": 4.9306,
+      "dgc137_sd": 0.4873,
+      "fold": 1.731,
+      "t_val": 11.452,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 2.1408627792256774e-19,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 8,
+      "prism_label": "V. harveyi 6AC12",
+      "strain_id": "6AC-1-2",
+      "tip_id": "LOCAL__6AC-1-2",
+      "species": "Vibrio harveyi",
+      "vpsr_pid": 96.85,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.9805,
+        1.1375,
+        1.0945,
+        1.0855
+      ],
+      "dgc137_reps_n4": [
+        2.2305,
+        2.1305,
+        2.3,
+        2.3375
+      ],
+      "ev_mean": 1.0745,
+      "ev_sd": 0.0666,
+      "dgc137_mean": 2.2496,
+      "dgc137_sd": 0.091,
+      "fold": 2.094,
+      "t_val": 6.461,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 5.045825136530346e-08,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 9,
+      "prism_label": "V. diabolicus 6AT2",
+      "strain_id": "6AT-2",
+      "tip_id": "LOCAL__6AT-2",
+      "species": "Vibrio diabolicus",
+      "vpsr_pid": 98.65,
+      "vpsr_iface_ident_23": 21,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.7115,
+        1.6575,
+        1.344,
+        1.4845
+      ],
+      "dgc137_reps_n4": [
+        3.571,
+        3.5155,
+        3.4475,
+        3.4705
+      ],
+      "ev_mean": 1.5494,
+      "ev_sd": 0.1677,
+      "dgc137_mean": 3.5011,
+      "dgc137_sd": 0.0545,
+      "fold": 2.26,
+      "t_val": 10.731,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 1.0285554428180963e-17,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 10,
+      "prism_label": "V. alginolyticus 5DC1",
+      "strain_id": "5DC-1",
+      "tip_id": "LOCAL__5DC-1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.55,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.4545,
+        1.3175,
+        1.6675,
+        1.7515
+      ],
+      "dgc137_reps_n4": [
+        2.6105,
+        2.7155,
+        3.0285,
+        2.7955
+      ],
+      "ev_mean": 1.5477,
+      "ev_sd": 0.198,
+      "dgc137_mean": 2.7875,
+      "dgc137_sd": 0.1776,
+      "fold": 1.801,
+      "t_val": 6.817,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 8.878478003817472e-09,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 11,
+      "prism_label": "V. alginolyticus 6DT4",
+      "strain_id": "6DT-4",
+      "tip_id": "LOCAL__6DT-4",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.869,
+        0.8455,
+        0.829,
+        0.8815
+      ],
+      "dgc137_reps_n4": [
+        2.968,
+        2.9645,
+        2.7565,
+        3.082
+      ],
+      "ev_mean": 0.8562,
+      "ev_sd": 0.0235,
+      "dgc137_mean": 2.9428,
+      "dgc137_sd": 0.1356,
+      "fold": 3.437,
+      "t_val": 11.472,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 1.916691402982379e-19,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 12,
+      "prism_label": "V. alginolyticus 1AC41",
+      "strain_id": "1AC-4-1",
+      "tip_id": "LOCAL__1AC-4-1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.2795,
+        2.4415,
+        2.3875,
+        2.5905
+      ],
+      "dgc137_reps_n4": [
+        2.903,
+        2.968,
+        2.9065,
+        3.1375
+      ],
+      "ev_mean": 2.4247,
+      "ev_sd": 0.1294,
+      "dgc137_mean": 2.9787,
+      "dgc137_sd": 0.11,
+      "fold": 1.228,
+      "t_val": 3.046,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 0.05333255667954665,
+      "p_sidak_str": "0.0533",
+      "sig": "ns"
+    },
+    {
+      "order_idx": 13,
+      "prism_label": "V. alginolyticus 1AC43",
+      "strain_id": "1AC-4-3",
+      "tip_id": "LOCAL__1AC-4-3",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.9995,
+        1.0965,
+        1.101,
+        1.045
+      ],
+      "dgc137_reps_n4": [
+        2.8815,
+        3.0485,
+        3.2065,
+        3.2155
+      ],
+      "ev_mean": 1.0605,
+      "ev_sd": 0.0479,
+      "dgc137_mean": 3.088,
+      "dgc137_sd": 0.1576,
+      "fold": 2.912,
+      "t_val": 11.148,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 1.0942099065447687e-18,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 14,
+      "prism_label": "V. alginolyticus 1AC45",
+      "strain_id": "1AC-4-5",
+      "tip_id": "LOCAL__1AC-4-5",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.345,
+        1.337,
+        1.2835,
+        1.26
+      ],
+      "dgc137_reps_n4": [
+        3.4295,
+        3.5435,
+        4.1605,
+        3.475
+      ],
+      "ev_mean": 1.3064,
+      "ev_sd": 0.0412,
+      "dgc137_mean": 3.6521,
+      "dgc137_sd": 0.3421,
+      "fold": 2.796,
+      "t_val": 12.898,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 9.69050006227633e-23,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 15,
+      "prism_label": "V. alginolyticus 2AC62",
+      "strain_id": "2AC-6-2",
+      "tip_id": "LOCAL__2AC-6-2",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.766,
+        2.5765,
+        2.7565,
+        2.512
+      ],
+      "dgc137_reps_n4": [
+        5.585,
+        6.034,
+        6.218,
+        7.063
+      ],
+      "ev_mean": 2.6528,
+      "ev_sd": 0.1281,
+      "dgc137_mean": 6.225,
+      "dgc137_sd": 0.6187,
+      "fold": 2.347,
+      "t_val": 19.642,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 4.158420336736674e-37,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 16,
+      "prism_label": "V. alginolyticus 2AT1",
+      "strain_id": "2AT-1",
+      "tip_id": "LOCAL__2AT-1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.0105,
+        1.405,
+        1.9645,
+        1.908
+      ],
+      "dgc137_reps_n4": [
+        3.11,
+        3.22,
+        2.919,
+        2.8285
+      ],
+      "ev_mean": 1.822,
+      "ev_sd": 0.2811,
+      "dgc137_mean": 3.0194,
+      "dgc137_sd": 0.1779,
+      "fold": 1.657,
+      "t_val": 6.584,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 2.7859636482375313e-08,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 17,
+      "prism_label": "V. alginolyticus 2DC632",
+      "strain_id": "2DC-6-3-2",
+      "tip_id": "LOCAL__2DC-6-3-2",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.0445,
+        1.054,
+        1.0755,
+        1.0325
+      ],
+      "dgc137_reps_n4": [
+        3.472,
+        4.2785,
+        4.132,
+        3.5865
+      ],
+      "ev_mean": 1.0516,
+      "ev_sd": 0.0182,
+      "dgc137_mean": 3.8673,
+      "dgc137_sd": 0.3976,
+      "fold": 3.677,
+      "t_val": 15.481,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 1.611483081850534e-28,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 18,
+      "prism_label": "V. alginolyticus 43097",
+      "strain_id": "SCSIO 43097",
+      "tip_id": "GCF_023650755.1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 100.0,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.511,
+        2.158,
+        2.2835,
+        2.6575
+      ],
+      "dgc137_reps_n4": [
+        5.5365,
+        5.074,
+        4.9845,
+        6.4025
+      ],
+      "ev_mean": 2.4025,
+      "ev_sd": 0.2242,
+      "dgc137_mean": 5.4994,
+      "dgc137_sd": 0.6489,
+      "fold": 2.289,
+      "t_val": 17.028,
+      "df_res": 114,
+      "ms_res": 0.066154,
+      "se_diff": 0.181871,
+      "p_sidak": 8.033942601911164e-32,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    }
+  ],
+  "fig5d_6h_n4": [
+    {
+      "order_idx": 0,
+      "prism_label": "V. mediterranei 5DT1",
+      "strain_id": "5DT-1",
+      "tip_id": "LOCAL__5DT-1",
+      "species": "Vibrio mediterranei",
+      "vpsr_pid": 66.89,
+      "vpsr_iface_ident_23": 14,
+      "vpsr_iface_sim_23": 21,
+      "ev_reps_n4": [
+        1.563,
+        1.903,
+        1.595,
+        1.744
+      ],
+      "dgc137_reps_n4": [
+        7.0345,
+        7.0305,
+        6.4435,
+        7.9815
+      ],
+      "ev_mean": 1.7012,
+      "ev_sd": 0.1559,
+      "dgc137_mean": 7.1225,
+      "dgc137_sd": 0.6364,
+      "fold": 4.187,
+      "t_val": 7.716,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 9.428410189978815e-11,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 1,
+      "prism_label": "V. proteolyticus 2AC32",
+      "strain_id": "2AC-3-2",
+      "tip_id": "LOCAL__2AC-3-2",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.884,
+        1.011,
+        0.894,
+        0.7415
+      ],
+      "dgc137_reps_n4": [
+        6.0235,
+        9.1935,
+        7.9595,
+        8.598
+      ],
+      "ev_mean": 0.8826,
+      "ev_sd": 0.1103,
+      "dgc137_mean": 7.9436,
+      "dgc137_sd": 1.3757,
+      "fold": 9.0,
+      "t_val": 10.05,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 4.028758179593559e-16,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 2,
+      "prism_label": "V. proteolyticus 2AC331",
+      "strain_id": "2AC-3-3-1",
+      "tip_id": "LOCAL__2AC-3-3-1",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        3.305,
+        3.491,
+        3.649,
+        4.068
+      ],
+      "dgc137_reps_n4": [
+        3.985,
+        4.496,
+        5.285,
+        4.47
+      ],
+      "ev_mean": 3.6282,
+      "ev_sd": 0.3251,
+      "dgc137_mean": 4.559,
+      "dgc137_sd": 0.538,
+      "fold": 1.257,
+      "t_val": 1.325,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 0.9808310164594749,
+      "p_sidak_str": "0.9808",
+      "sig": "ns"
+    },
+    {
+      "order_idx": 3,
+      "prism_label": "V. proteolyticus 2AC343",
+      "strain_id": "2AC-3-4-3",
+      "tip_id": "LOCAL__2AC-3-4-3",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.625,
+        2.0395,
+        2.8115,
+        2.7145
+      ],
+      "dgc137_reps_n4": [
+        5.1505,
+        4.4105,
+        4.0565,
+        5.4445
+      ],
+      "ev_mean": 2.5476,
+      "ev_sd": 0.3472,
+      "dgc137_mean": 4.7655,
+      "dgc137_sd": 0.6424,
+      "fold": 1.871,
+      "t_val": 3.157,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 0.03808142396024613,
+      "p_sidak_str": "0.0381",
+      "sig": "*"
+    },
+    {
+      "order_idx": 4,
+      "prism_label": "V. proteolyticus 2AC351",
+      "strain_id": "2AC-3-5-1",
+      "tip_id": "LOCAL__2AC-3-5-1",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.065,
+        1.13,
+        1.0995,
+        1.6005
+      ],
+      "dgc137_reps_n4": [
+        5.8895,
+        6.4315,
+        5.421,
+        5.473
+      ],
+      "ev_mean": 1.2237,
+      "ev_sd": 0.2526,
+      "dgc137_mean": 5.8037,
+      "dgc137_sd": 0.4681,
+      "fold": 4.743,
+      "t_val": 6.519,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 3.817730740571424e-08,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 5,
+      "prism_label": "V. proteolyticus 2DC621",
+      "strain_id": "2DC-6-2-1",
+      "tip_id": "LOCAL__2DC-6-2-1",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        4.653,
+        4.6555,
+        4.8595,
+        3.978
+      ],
+      "dgc137_reps_n4": [
+        10.4855,
+        9.6005,
+        9.4075,
+        10.8285
+      ],
+      "ev_mean": 4.5365,
+      "ev_sd": 0.3847,
+      "dgc137_mean": 10.0805,
+      "dgc137_sd": 0.6848,
+      "fold": 2.222,
+      "t_val": 7.891,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 3.823406049333307e-11,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 6,
+      "prism_label": "V. proteolyticus 5DT3",
+      "strain_id": "5DT-3",
+      "tip_id": "LOCAL__5DT-3",
+      "species": "Vibrio proteolyticus",
+      "vpsr_pid": 78.38,
+      "vpsr_iface_ident_23": 18,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.6555,
+        2.103,
+        3.199,
+        2.3405
+      ],
+      "dgc137_reps_n4": [
+        8.391,
+        6.3695,
+        7.205,
+        8.514
+      ],
+      "ev_mean": 2.3245,
+      "ev_sd": 0.6485,
+      "dgc137_mean": 7.6199,
+      "dgc137_sd": 1.0214,
+      "fold": 3.278,
+      "t_val": 7.537,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 2.3648366949974247e-10,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 7,
+      "prism_label": "V. harveyi 1DC34",
+      "strain_id": "1DC-3-4",
+      "tip_id": "LOCAL__1DC-3-4",
+      "species": "Vibrio harveyi",
+      "vpsr_pid": 96.62,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        2.0895,
+        2.309,
+        2.517,
+        2.668
+      ],
+      "dgc137_reps_n4": [
+        4.6465,
+        4.3315,
+        4.7125,
+        5.2545
+      ],
+      "ev_mean": 2.3959,
+      "ev_sd": 0.2518,
+      "dgc137_mean": 4.7363,
+      "dgc137_sd": 0.3834,
+      "fold": 1.977,
+      "t_val": 3.331,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 0.021927613369181413,
+      "p_sidak_str": "0.0219",
+      "sig": "*"
+    },
+    {
+      "order_idx": 8,
+      "prism_label": "V. harveyi 6AC12",
+      "strain_id": "6AC-1-2",
+      "tip_id": "LOCAL__6AC-1-2",
+      "species": "Vibrio harveyi",
+      "vpsr_pid": 96.85,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.473,
+        0.4265,
+        0.4655,
+        0.5175
+      ],
+      "dgc137_reps_n4": [
+        2.446,
+        2.2915,
+        2.393,
+        1.9645
+      ],
+      "ev_mean": 0.4706,
+      "ev_sd": 0.0373,
+      "dgc137_mean": 2.2738,
+      "dgc137_sd": 0.2159,
+      "fold": 4.831,
+      "t_val": 2.566,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 0.19838326604416404,
+      "p_sidak_str": "0.1984",
+      "sig": "ns"
+    },
+    {
+      "order_idx": 9,
+      "prism_label": "V. diabolicus 6AT2",
+      "strain_id": "6AT-2",
+      "tip_id": "LOCAL__6AT-2",
+      "species": "Vibrio diabolicus",
+      "vpsr_pid": 98.65,
+      "vpsr_iface_ident_23": 21,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.4135,
+        0.4295,
+        0.409,
+        0.414
+      ],
+      "dgc137_reps_n4": [
+        2.37,
+        2.4675,
+        2.436,
+        2.9075
+      ],
+      "ev_mean": 0.4165,
+      "ev_sd": 0.009,
+      "dgc137_mean": 2.5453,
+      "dgc137_sd": 0.2449,
+      "fold": 6.111,
+      "t_val": 3.03,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 0.05597396653450046,
+      "p_sidak_str": "0.0560",
+      "sig": "ns"
+    },
+    {
+      "order_idx": 10,
+      "prism_label": "V. alginolyticus 5DC1",
+      "strain_id": "5DC-1",
+      "tip_id": "LOCAL__5DC-1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.55,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.7115,
+        0.6035,
+        0.859,
+        0.843
+      ],
+      "dgc137_reps_n4": [
+        4.7975,
+        4.3285,
+        4.261,
+        5.305
+      ],
+      "ev_mean": 0.7542,
+      "ev_sd": 0.1203,
+      "dgc137_mean": 4.673,
+      "dgc137_sd": 0.4842,
+      "fold": 6.196,
+      "t_val": 5.578,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 3.1595967815830287e-06,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 11,
+      "prism_label": "V. alginolyticus 6DT4",
+      "strain_id": "6DT-4",
+      "tip_id": "LOCAL__6DT-4",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.7145,
+        1.8585,
+        2.2215,
+        2.163
+      ],
+      "dgc137_reps_n4": [
+        10.626,
+        9.8165,
+        9.16,
+        10.3015
+      ],
+      "ev_mean": 1.9894,
+      "ev_sd": 0.2427,
+      "dgc137_mean": 9.976,
+      "dgc137_sd": 0.6376,
+      "fold": 5.015,
+      "t_val": 11.368,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 3.3629347441469095e-19,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 12,
+      "prism_label": "V. alginolyticus 1AC41",
+      "strain_id": "1AC-4-1",
+      "tip_id": "LOCAL__1AC-4-1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.8315,
+        2.376,
+        2.3415,
+        2.222
+      ],
+      "dgc137_reps_n4": [
+        21.5015,
+        25.4665,
+        24.8315,
+        28.1875
+      ],
+      "ev_mean": 2.1927,
+      "ev_sd": 0.2497,
+      "dgc137_mean": 24.9967,
+      "dgc137_sd": 2.7475,
+      "fold": 11.4,
+      "t_val": 32.458,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 3.829472913770339e-58,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 13,
+      "prism_label": "V. alginolyticus 1AC43",
+      "strain_id": "1AC-4-3",
+      "tip_id": "LOCAL__1AC-4-3",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.3785,
+        0.531,
+        0.57,
+        0.465
+      ],
+      "dgc137_reps_n4": [
+        18.1405,
+        18.1565,
+        21.3785,
+        22.5565
+      ],
+      "ev_mean": 0.4861,
+      "ev_sd": 0.0838,
+      "dgc137_mean": 20.058,
+      "dgc137_sd": 2.2567,
+      "fold": 41.261,
+      "t_val": 27.857,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 2.0327433328364367e-51,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 14,
+      "prism_label": "V. alginolyticus 1AC45",
+      "strain_id": "1AC-4-5",
+      "tip_id": "LOCAL__1AC-4-5",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.3365,
+        0.2945,
+        0.3025,
+        0.401
+      ],
+      "dgc137_reps_n4": [
+        18.558,
+        18.1465,
+        18.7935,
+        18.5995
+      ],
+      "ev_mean": 0.3336,
+      "ev_sd": 0.0485,
+      "dgc137_mean": 18.5244,
+      "dgc137_sd": 0.272,
+      "fold": 55.525,
+      "t_val": 25.891,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 2.758612159803759e-48,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 15,
+      "prism_label": "V. alginolyticus 2AC62",
+      "strain_id": "2AC-6-2",
+      "tip_id": "LOCAL__2AC-6-2",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.6175,
+        0.7815,
+        0.96,
+        0.805
+      ],
+      "dgc137_reps_n4": [
+        11.9915,
+        9.0735,
+        10.8935,
+        13.165
+      ],
+      "ev_mean": 0.791,
+      "ev_sd": 0.1402,
+      "dgc137_mean": 11.2809,
+      "dgc137_sd": 1.7395,
+      "fold": 14.262,
+      "t_val": 14.931,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 2.591108323329581e-27,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 16,
+      "prism_label": "V. alginolyticus 2AT1",
+      "strain_id": "2AT-1",
+      "tip_id": "LOCAL__2AT-1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.1755,
+        1.9265,
+        1.9835,
+        2.021
+      ],
+      "dgc137_reps_n4": [
+        9.4945,
+        9.493,
+        9.0725,
+        12.8795
+      ],
+      "ev_mean": 1.7766,
+      "ev_sd": 0.4026,
+      "dgc137_mean": 10.2349,
+      "dgc137_sd": 1.7742,
+      "fold": 5.761,
+      "t_val": 12.039,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 9.249149386493404e-21,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 17,
+      "prism_label": "V. alginolyticus 2DC632",
+      "strain_id": "2DC-6-3-2",
+      "tip_id": "LOCAL__2DC-6-3-2",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 99.78,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        0.3935,
+        0.5425,
+        0.4895,
+        0.508
+      ],
+      "dgc137_reps_n4": [
+        20.978,
+        19.969,
+        25.4705,
+        26.9025
+      ],
+      "ev_mean": 0.4834,
+      "ev_sd": 0.0638,
+      "dgc137_mean": 23.33,
+      "dgc137_sd": 3.375,
+      "fold": 48.265,
+      "t_val": 32.518,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 3.1594953555974972e-58,
+      "p_sidak_str": "<0.0001",
+      "sig": "****"
+    },
+    {
+      "order_idx": 18,
+      "prism_label": "V. alginolyticus 43097",
+      "strain_id": "SCSIO 43097",
+      "tip_id": "GCF_023650755.1",
+      "species": "Vibrio alginolyticus",
+      "vpsr_pid": 100.0,
+      "vpsr_iface_ident_23": 23,
+      "vpsr_iface_sim_23": 23,
+      "ev_reps_n4": [
+        1.8905,
+        1.6905,
+        1.5865,
+        2.6975
+      ],
+      "dgc137_reps_n4": [
+        3.3555,
+        3.857,
+        3.8935,
+        3.5705
+      ],
+      "ev_mean": 1.9663,
+      "ev_sd": 0.5036,
+      "dgc137_mean": 3.6691,
+      "dgc137_sd": 0.2541,
+      "fold": 1.866,
+      "t_val": 2.424,
+      "df_res": 114,
+      "ms_res": 0.987229,
+      "se_diff": 0.702577,
+      "p_sidak": 0.27710248492154516,
+      "p_sidak_str": "0.2771",
+      "sig": "ns"
+    }
+  ]
+}

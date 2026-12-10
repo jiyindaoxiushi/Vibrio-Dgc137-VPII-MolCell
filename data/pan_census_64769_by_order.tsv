@@ -1,0 +1,14 @@
+taxon_bucket	n_complete_genomes_refseq	n_dgc137_tblastn_any_ggdef	pct_any_ggdef_tblastn	n_divergent_pas_ggdef_tblastn	n_dgc137_clade_complete	n_dgc137_clade_all_dedup	pct_vpsr_host
+Vibrionales	973	461	47.38	168	17	42	98.2
+Alteromonadales	474	413	87.13	406	0	0	0.0
+Pseudomonadales & Moraxellales	5344	2811	52.6	2722	0	0	0.0
+Oceanospirillales	355	232	65.35	218	0	0	0.0
+Enterobacterales	16849	3356	19.92	1265	0	0	0.0
+Xanthomonadales	1735	439	25.3	397	0	0	0.0
+Burkholderiales (Betaproteobacteria)	3701	1347	36.4	1039	0	0	0.0
+Hyphomicrobiales & Rhodospirillales (Alpha)	3865	1054	27.27	727	0	0	0.0
+Campylobacterales	1567	201	12.83	115	0	0	0.0
+Geobacterales & Desulfobacterota	345	116	33.62	102	0	0	0.0
+Bacillales & Eubacteriales (Bacillota)	14960	1462	9.77	774	0	0	0.0
+Mycobacteriales & Actinomycetota	6424	1258	19.58	476	0	0	0.0
+Cyanobacteriota	432	162	37.5	152	0	0	0.0

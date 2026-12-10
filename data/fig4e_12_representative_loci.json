@@ -1,0 +1,3651 @@
+{
+  "description": "Figure 4E representative genomic loci (n = 12) and quantitative pairwise BLASTN synteny",
+  "rows_12": [
+    {
+      "strain": "LVP37",
+      "group": "trmA_gi",
+      "species": "V. parahaemolyticus",
+      "size_bp": 11565,
+      "attL": 0.0,
+      "attR": 11564.0,
+      "left_contig_break": false,
+      "split_contig": true,
+      "break_bp": 5575.0,
+      "genes": [
+        {
+          "start_bp": -1103.0,
+          "end_bp": -462.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "fabR"
+        },
+        {
+          "start_bp": -462.0,
+          "end_bp": -97.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": ""
+        },
+        {
+          "start_bp": 199.0,
+          "end_bp": 1476.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intV"
+        },
+        {
+          "start_bp": 1905.0,
+          "end_bp": 2810.0,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 3280.0,
+          "end_bp": 4815.0,
+          "strand": "-",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 5385.0,
+          "end_bp": 5479.0,
+          "strand": "+",
+          "cat": "transposase",
+          "label": ""
+        },
+        {
+          "start_bp": 5593.0,
+          "end_bp": 5931.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 6431.0,
+          "end_bp": 7399.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 7396.0,
+          "end_bp": 7617.0,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "rdfV"
+        },
+        {
+          "start_bp": 7695.0,
+          "end_bp": 8684.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 8795.0,
+          "end_bp": 9241.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 9282.0,
+          "end_bp": 9926.0,
+          "strand": "-",
+          "cat": "inovirus",
+          "label": "gp2"
+        },
+        {
+          "start_bp": 10373.0,
+          "end_bp": 11308.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 11519.0,
+          "end_bp": 12628.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "trmA"
+        }
+      ],
+      "contig_breaks": [
+        5100.0
+      ],
+      "size_label": "~11.6 kb (2 ctgs //)"
+    },
+    {
+      "strain": "YA00222090-VCH",
+      "group": "trmA_gi",
+      "species": "V. cholerae",
+      "size_bp": 14707,
+      "attL": 0.0,
+      "attR": 14706.0,
+      "left_contig_break": false,
+      "split_contig": true,
+      "break_bp": 1869.0,
+      "genes": [
+        {
+          "start_bp": -1120.0,
+          "end_bp": -479.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "fabR"
+        },
+        {
+          "start_bp": -439.0,
+          "end_bp": -68.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": ""
+        },
+        {
+          "start_bp": 187.0,
+          "end_bp": 1464.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intV"
+        },
+        {
+          "start_bp": 1894.0,
+          "end_bp": 2799.0,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 3270.0,
+          "end_bp": 4805.0,
+          "strand": "-",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 4904.0,
+          "end_bp": 5449.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 5513.0,
+          "end_bp": 5839.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 5826.0,
+          "end_bp": 6236.0,
+          "strand": "+",
+          "cat": "rm",
+          "label": ""
+        },
+        {
+          "start_bp": 6491.0,
+          "end_bp": 6958.0,
+          "strand": "+",
+          "cat": "radc",
+          "label": "radC"
+        },
+        {
+          "start_bp": 6955.0,
+          "end_bp": 7401.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 7443.0,
+          "end_bp": 7874.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 7935.0,
+          "end_bp": 8144.0,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "rdfV"
+        },
+        {
+          "start_bp": 8222.0,
+          "end_bp": 9211.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 9321.0,
+          "end_bp": 9767.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 9807.0,
+          "end_bp": 10451.0,
+          "strand": "-",
+          "cat": "inovirus",
+          "label": ""
+        },
+        {
+          "start_bp": 10634.0,
+          "end_bp": 11650.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 11782.0,
+          "end_bp": 12453.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 12782.0,
+          "end_bp": 13249.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 13246.0,
+          "end_bp": 14469.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 14661.0,
+          "end_bp": 15770.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "trmA"
+        }
+      ],
+      "contig_breaks": [
+        1679.0
+      ],
+      "size_label": "~14.7 kb (2 ctgs //)"
+    },
+    {
+      "group": "trmA_gi",
+      "strain": "ANC4-19",
+      "species": "V. alginolyticus",
+      "size_bp": 16956,
+      "site_sub": "",
+      "is_ref": false,
+      "attL_bp": 0.0,
+      "attR_bp": 16956.0,
+      "genes": [
+        {
+          "start_bp": -1116.1,
+          "end_bp": -475.5,
+          "strand": "+",
+          "cat": "anchor",
+          "label": ""
+        },
+        {
+          "start_bp": -475.5,
+          "end_bp": -110.5,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "yijD"
+        },
+        {
+          "start_bp": 184.8,
+          "end_bp": 1460.7,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intV"
+        },
+        {
+          "start_bp": 1889.4,
+          "end_bp": 2793.7,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 3263.3,
+          "end_bp": 4797.0,
+          "strand": "-",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 5173.7,
+          "end_bp": 6734.6,
+          "strand": "+",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 6907.2,
+          "end_bp": 7694.6,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 7758.6,
+          "end_bp": 8105.1,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 8125.4,
+          "end_bp": 8481.1,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 8735.7,
+          "end_bp": 9202.3,
+          "strand": "+",
+          "cat": "radc",
+          "label": "radC"
+        },
+        {
+          "start_bp": 9199.2,
+          "end_bp": 9647.1,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 9688.8,
+          "end_bp": 10119.6,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 10178.5,
+          "end_bp": 10387.4,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "rdfV"
+        },
+        {
+          "start_bp": 10465.3,
+          "end_bp": 11453.4,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 11563.3,
+          "end_bp": 12009.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 12048.8,
+          "end_bp": 12692.4,
+          "strand": "-",
+          "cat": "inovirus",
+          "label": "gp2"
+        },
+        {
+          "start_bp": 12875.2,
+          "end_bp": 13980.2,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 14035.3,
+          "end_bp": 14705.7,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 15034.5,
+          "end_bp": 15501.1,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 15497.9,
+          "end_bp": 16720.1,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 16911.8,
+          "end_bp": 18019.9,
+          "strand": "-",
+          "cat": "anchor",
+          "label": ""
+        }
+      ],
+      "split_contig": false,
+      "attL": 0.0,
+      "attR": 16956.0
+    },
+    {
+      "group": "trmA_gi",
+      "strain": "SCSIO 43097",
+      "species": "V. alginolyticus",
+      "size_bp": 21762,
+      "site_sub": "",
+      "is_ref": true,
+      "attL_bp": 0.0,
+      "attR_bp": 21762.0,
+      "genes": [
+        {
+          "start_bp": -1102.2,
+          "end_bp": -461.5,
+          "strand": "+",
+          "cat": "anchor",
+          "label": ""
+        },
+        {
+          "start_bp": -461.5,
+          "end_bp": -96.5,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "yijD"
+        },
+        {
+          "start_bp": 198.9,
+          "end_bp": 1475.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intV"
+        },
+        {
+          "start_bp": 1904.7,
+          "end_bp": 2809.1,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 3278.6,
+          "end_bp": 4812.7,
+          "strand": "-",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 5181.5,
+          "end_bp": 6742.4,
+          "strand": "+",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 6915.3,
+          "end_bp": 7702.8,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 7766.8,
+          "end_bp": 8092.5,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 8079.5,
+          "end_bp": 8489.3,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 8597.3,
+          "end_bp": 9726.4,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 9728.3,
+          "end_bp": 11154.3,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 11221.5,
+          "end_bp": 11823.0,
+          "strand": "-",
+          "cat": "lpob",
+          "label": "lpoB"
+        },
+        {
+          "start_bp": 11832.0,
+          "end_bp": 13153.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 13556.8,
+          "end_bp": 14023.5,
+          "strand": "+",
+          "cat": "radc",
+          "label": ""
+        },
+        {
+          "start_bp": 14020.5,
+          "end_bp": 14468.2,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 14507.2,
+          "end_bp": 14937.9,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 14996.7,
+          "end_bp": 15205.5,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "rdfV"
+        },
+        {
+          "start_bp": 15283.6,
+          "end_bp": 16271.9,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 16381.9,
+          "end_bp": 16827.7,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 16867.6,
+          "end_bp": 17510.9,
+          "strand": "-",
+          "cat": "inovirus",
+          "label": ""
+        },
+        {
+          "start_bp": 17694.0,
+          "end_bp": 18799.2,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 18854.2,
+          "end_bp": 19524.7,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 19853.5,
+          "end_bp": 20320.3,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 20317.3,
+          "end_bp": 21539.2,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 21731.2,
+          "end_bp": 22839.5,
+          "strand": "-",
+          "cat": "anchor",
+          "label": ""
+        }
+      ],
+      "split_contig": false,
+      "attL": 0.0,
+      "attR": 21762.0
+    },
+    {
+      "group": "trmA_gi",
+      "strain": "HS-180-2",
+      "species": "V. diabolicus",
+      "size_bp": 27504,
+      "site_sub": "",
+      "is_ref": false,
+      "attL_bp": 0.0,
+      "attR_bp": 27504.0,
+      "genes": [
+        {
+          "start_bp": -1117.9,
+          "end_bp": -477.1,
+          "strand": "+",
+          "cat": "anchor",
+          "label": ""
+        },
+        {
+          "start_bp": -477.1,
+          "end_bp": -112.1,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "yijD"
+        },
+        {
+          "start_bp": 185.4,
+          "end_bp": 1452.7,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intV"
+        },
+        {
+          "start_bp": 1887.3,
+          "end_bp": 2798.0,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 3383.5,
+          "end_bp": 3904.2,
+          "strand": "-",
+          "cat": "dmso",
+          "label": ""
+        },
+        {
+          "start_bp": 3897.2,
+          "end_bp": 4471.9,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 4663.8,
+          "end_bp": 7106.4,
+          "strand": "+",
+          "cat": "dmso",
+          "label": "dmsA"
+        },
+        {
+          "start_bp": 7118.6,
+          "end_bp": 7738.0,
+          "strand": "+",
+          "cat": "dmso",
+          "label": "dmsB"
+        },
+        {
+          "start_bp": 7740.1,
+          "end_bp": 8584.6,
+          "strand": "+",
+          "cat": "dmso",
+          "label": "dmsC"
+        },
+        {
+          "start_bp": 8943.4,
+          "end_bp": 10477.5,
+          "strand": "-",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 10846.3,
+          "end_bp": 12407.7,
+          "strand": "+",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 12580.5,
+          "end_bp": 13368.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 13432.0,
+          "end_bp": 14312.3,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 14526.2,
+          "end_bp": 16228.2,
+          "strand": "+",
+          "cat": "rm",
+          "label": "hsdM"
+        },
+        {
+          "start_bp": 16218.3,
+          "end_bp": 17479.5,
+          "strand": "+",
+          "cat": "rm",
+          "label": "hsdS"
+        },
+        {
+          "start_bp": 17479.5,
+          "end_bp": 18407.9,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 18425.0,
+          "end_bp": 21650.3,
+          "strand": "+",
+          "cat": "rm",
+          "label": "hsdR"
+        },
+        {
+          "start_bp": 21905.1,
+          "end_bp": 22371.7,
+          "strand": "+",
+          "cat": "radc",
+          "label": ""
+        },
+        {
+          "start_bp": 22368.9,
+          "end_bp": 22817.5,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 22856.5,
+          "end_bp": 23287.3,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 23346.2,
+          "end_bp": 23555.2,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "rdfV"
+        },
+        {
+          "start_bp": 23633.1,
+          "end_bp": 24621.6,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 24731.4,
+          "end_bp": 25177.2,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 25219.1,
+          "end_bp": 25862.8,
+          "strand": "-",
+          "cat": "inovirus",
+          "label": ""
+        },
+        {
+          "start_bp": 26307.5,
+          "end_bp": 27247.9,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 27458.9,
+          "end_bp": 28567.3,
+          "strand": "-",
+          "cat": "anchor",
+          "label": ""
+        }
+      ],
+      "split_contig": false,
+      "attL": 0.0,
+      "attR": 27504.0
+    },
+    {
+      "strain": "B15",
+      "group": "trmA_gi",
+      "species": "V. alginolyticus",
+      "size_bp": 34990,
+      "left_contig_break": true,
+      "split_contig": false,
+      "genes": [
+        {
+          "start_bp": 199.0,
+          "end_bp": 1467.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intV"
+        },
+        {
+          "start_bp": 1902.0,
+          "end_bp": 2813.0,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 3399.0,
+          "end_bp": 3920.0,
+          "strand": "-",
+          "cat": "dmso",
+          "label": ""
+        },
+        {
+          "start_bp": 3913.0,
+          "end_bp": 4488.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 4680.0,
+          "end_bp": 7124.0,
+          "strand": "+",
+          "cat": "dmso",
+          "label": ""
+        },
+        {
+          "start_bp": 7136.0,
+          "end_bp": 7756.0,
+          "strand": "+",
+          "cat": "dmso",
+          "label": ""
+        },
+        {
+          "start_bp": 7758.0,
+          "end_bp": 8603.0,
+          "strand": "+",
+          "cat": "dmso",
+          "label": ""
+        },
+        {
+          "start_bp": 8635.0,
+          "end_bp": 8796.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": ""
+        },
+        {
+          "start_bp": 8962.0,
+          "end_bp": 10497.0,
+          "strand": "-",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 10866.0,
+          "end_bp": 12428.0,
+          "strand": "+",
+          "cat": "ggdef_other",
+          "label": ""
+        },
+        {
+          "start_bp": 12601.0,
+          "end_bp": 13389.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 13453.0,
+          "end_bp": 14325.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 14548.0,
+          "end_bp": 16251.0,
+          "strand": "+",
+          "cat": "rm",
+          "label": "hsdM"
+        },
+        {
+          "start_bp": 16241.0,
+          "end_bp": 17491.0,
+          "strand": "+",
+          "cat": "rm",
+          "label": "hsdS"
+        },
+        {
+          "start_bp": 17491.0,
+          "end_bp": 18420.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 18437.0,
+          "end_bp": 21664.0,
+          "strand": "+",
+          "cat": "rm",
+          "label": "hsdR"
+        },
+        {
+          "start_bp": 21772.0,
+          "end_bp": 22914.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 22916.0,
+          "end_bp": 24343.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 24410.0,
+          "end_bp": 25012.0,
+          "strand": "-",
+          "cat": "lpob",
+          "label": ""
+        },
+        {
+          "start_bp": 25021.0,
+          "end_bp": 26343.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 26747.0,
+          "end_bp": 27217.0,
+          "strand": "+",
+          "cat": "radc",
+          "label": ""
+        },
+        {
+          "start_bp": 27214.0,
+          "end_bp": 27663.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 27702.0,
+          "end_bp": 28133.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 28192.0,
+          "end_bp": 28401.0,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "rdfV"
+        },
+        {
+          "start_bp": 28479.0,
+          "end_bp": 29468.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 29578.0,
+          "end_bp": 30024.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 30067.0,
+          "end_bp": 30720.0,
+          "strand": "-",
+          "cat": "inovirus",
+          "label": ""
+        },
+        {
+          "start_bp": 30889.0,
+          "end_bp": 31920.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 32065.0,
+          "end_bp": 32736.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 33065.0,
+          "end_bp": 33532.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 33529.0,
+          "end_bp": 34752.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 34944.0,
+          "end_bp": 36053.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "trmA"
+        }
+      ],
+      "attL": 0.0,
+      "attR": 34990.0,
+      "contig_breaks": [],
+      "size_label": "~35.0 kb"
+    },
+    {
+      "strain": "6AT-2",
+      "species": "V. diabolicus",
+      "group": "cdr_gi",
+      "size_bp": 52940,
+      "attL": 0.0,
+      "attR": 30200.0,
+      "break_range": [
+        24250.0,
+        27050.0
+      ],
+      "break_label": "~28 kb",
+      "break_below": false,
+      "size_label": "~53 kb",
+      "genes": [
+        {
+          "start_bp": -129.0,
+          "end_bp": -1.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "5' cdr'",
+          "lt": "NIFKAF_03423"
+        },
+        {
+          "start_bp": 123.0,
+          "end_bp": 251.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03424"
+        },
+        {
+          "start_bp": 375.0,
+          "end_bp": 2078.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "cdr",
+          "lt": "NIFKAF_03425"
+        },
+        {
+          "start_bp": 2518.0,
+          "end_bp": 3174.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03427"
+        },
+        {
+          "start_bp": 3235.0,
+          "end_bp": 4065.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": "",
+          "lt": "NIFKAF_03428"
+        },
+        {
+          "start_bp": 4071.0,
+          "end_bp": 4511.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": "",
+          "lt": "NIFKAF_03429"
+        },
+        {
+          "start_bp": 4512.0,
+          "end_bp": 5162.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03430"
+        },
+        {
+          "start_bp": 5168.0,
+          "end_bp": 6022.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": "",
+          "lt": "NIFKAF_03431"
+        },
+        {
+          "start_bp": 6124.0,
+          "end_bp": 7044.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": "IS5",
+          "lt": "NIFKAF_03432"
+        },
+        {
+          "start_bp": 7445.0,
+          "end_bp": 8125.0,
+          "strand": "+",
+          "cat": "ggdef_other",
+          "label": "",
+          "lt": "NIFKAF_03433"
+        },
+        {
+          "start_bp": 8656.0,
+          "end_bp": 9408.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "parA",
+          "lt": "NIFKAF_03434"
+        },
+        {
+          "start_bp": 9497.0,
+          "end_bp": 11002.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "relaxase",
+          "lt": "NIFKAF_03435"
+        },
+        {
+          "start_bp": 11176.0,
+          "end_bp": 11955.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03436"
+        },
+        {
+          "start_bp": 12073.0,
+          "end_bp": 12330.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03437"
+        },
+        {
+          "start_bp": 12530.0,
+          "end_bp": 14971.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03438"
+        },
+        {
+          "start_bp": 15595.0,
+          "end_bp": 16179.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03439"
+        },
+        {
+          "start_bp": 16190.0,
+          "end_bp": 16756.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03440"
+        },
+        {
+          "start_bp": 16833.0,
+          "end_bp": 17489.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "dsbA",
+          "lt": "NIFKAF_03441"
+        },
+        {
+          "start_bp": 17712.0,
+          "end_bp": 18251.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03442"
+        },
+        {
+          "start_bp": 18331.0,
+          "end_bp": 18696.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03443"
+        },
+        {
+          "start_bp": 19523.0,
+          "end_bp": 20419.0,
+          "strand": "-",
+          "cat": "dgc137",
+          "label": "dgc137",
+          "lt": "NIFKAF_03445"
+        },
+        {
+          "start_bp": 21335.0,
+          "end_bp": 21856.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "lt": "NIFKAF_03446"
+        },
+        {
+          "start_bp": 22144.0,
+          "end_bp": 23076.0,
+          "strand": "+",
+          "cat": "transposase",
+          "label": "IS30",
+          "lt": "NIFKAF_03447"
+        },
+        {
+          "start_bp": 28517.0,
+          "end_bp": 30169.0,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "intS",
+          "lt": "NIFKAF_03471"
+        },
+        {
+          "start_bp": 30200.0,
+          "end_bp": 31810.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "3' 'cdr",
+          "lt": "NIFKAF_03472"
+        }
+      ]
+    },
+    {
+      "strain": "PHLUSAVBR00073",
+      "species": "V. parahaemolyticus",
+      "group": "cdr_gi",
+      "size_bp": 52940,
+      "attL": 0.0,
+      "attR": 30200.0,
+      "contig_breaks": [
+        3165.0,
+        5888.0
+      ],
+      "break_range": [
+        24250.0,
+        27050.0
+      ],
+      "break_label": "",
+      "break_below": true,
+      "size_label": "~53 kb (6 ctgs //)",
+      "genes": [
+        {
+          "start_bp": -129.0,
+          "end_bp": 44.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "5' cdr'",
+          "ctg": "ctg30",
+          "lt": "DMW33_23570"
+        },
+        {
+          "start_bp": 123.0,
+          "end_bp": 1826.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "cdr",
+          "ctg": "ctg30",
+          "lt": "DMW33_23575"
+        },
+        {
+          "start_bp": 1994.0,
+          "end_bp": 2902.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": "IS5",
+          "ctg": "ctg30",
+          "lt": "DMW33_23580"
+        },
+        {
+          "start_bp": 3413.0,
+          "end_bp": 4165.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "parA",
+          "ctg": "ctg70",
+          "lt": "DMW33_26280"
+        },
+        {
+          "start_bp": 4253.0,
+          "end_bp": 5758.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "relaxase",
+          "ctg": "ctg70",
+          "lt": "DMW33_26285"
+        },
+        {
+          "start_bp": 6018.0,
+          "end_bp": 6504.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24910"
+        },
+        {
+          "start_bp": 6820.0,
+          "end_bp": 7077.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24915"
+        },
+        {
+          "start_bp": 7357.0,
+          "end_bp": 7620.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24920"
+        },
+        {
+          "start_bp": 7824.0,
+          "end_bp": 8441.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24925"
+        },
+        {
+          "start_bp": 8683.0,
+          "end_bp": 9165.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24930"
+        },
+        {
+          "start_bp": 9184.0,
+          "end_bp": 10152.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24935"
+        },
+        {
+          "start_bp": 10529.0,
+          "end_bp": 15079.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24940"
+        },
+        {
+          "start_bp": 15811.0,
+          "end_bp": 16395.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24945"
+        },
+        {
+          "start_bp": 16406.0,
+          "end_bp": 16972.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24950"
+        },
+        {
+          "start_bp": 17049.0,
+          "end_bp": 17705.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "dsbA",
+          "ctg": "ctg39",
+          "lt": "DMW33_24955"
+        },
+        {
+          "start_bp": 17928.0,
+          "end_bp": 18467.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24960"
+        },
+        {
+          "start_bp": 18547.0,
+          "end_bp": 18912.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24965"
+        },
+        {
+          "start_bp": 19738.0,
+          "end_bp": 20634.0,
+          "strand": "-",
+          "cat": "dgc137",
+          "label": "dgc137",
+          "ctg": "ctg39",
+          "lt": "DMW33_24970"
+        },
+        {
+          "start_bp": 21550.0,
+          "end_bp": 22071.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "",
+          "ctg": "ctg39",
+          "lt": "DMW33_24980"
+        },
+        {
+          "start_bp": 22320.0,
+          "end_bp": 23292.0,
+          "strand": "+",
+          "cat": "transposase",
+          "label": "IS30",
+          "ctg": "ctg39",
+          "lt": "DMW33_24985"
+        },
+        {
+          "start_bp": 28532.0,
+          "end_bp": 30184.0,
+          "strand": "-",
+          "cat": "integrase",
+          "label": "intS",
+          "ctg": "ctg27",
+          "lt": "DMW33_22745"
+        },
+        {
+          "start_bp": 30215.0,
+          "end_bp": 31825.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "3' 'cdr",
+          "ctg": "ctg27",
+          "lt": "DMW33_22740"
+        }
+      ]
+    },
+    {
+      "strain": "K01M1",
+      "species": "V. alginolyticus (+8)",
+      "group": "integron",
+      "size_label": "~138 kb",
+      "break_range": [
+        16650.0,
+        19200.0
+      ],
+      "break_label": "~95 kb",
+      "genes": [
+        {
+          "start_bp": 0.0,
+          "end_bp": 500.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 529.0,
+          "end_bp": 717.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 911.0,
+          "end_bp": 1843.0,
+          "strand": "+",
+          "cat": "transposase",
+          "label": "IS30"
+        },
+        {
+          "start_bp": 1873.0,
+          "end_bp": 2361.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 2679.0,
+          "end_bp": 4028.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intA"
+        },
+        {
+          "start_bp": 4166.0,
+          "end_bp": 5008.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 5023.0,
+          "end_bp": 5799.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 5988.0,
+          "end_bp": 6878.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intI"
+        },
+        {
+          "start_bp": 6875.0,
+          "end_bp": 7510.0,
+          "strand": "+",
+          "cat": "transposase",
+          "label": "IS91"
+        },
+        {
+          "start_bp": 8557.0,
+          "end_bp": 8700.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 9042.0,
+          "end_bp": 9953.0,
+          "strand": "-",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 10185.0,
+          "end_bp": 11435.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": "IS3"
+        },
+        {
+          "start_bp": 11575.0,
+          "end_bp": 12468.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": "IS110"
+        },
+        {
+          "start_bp": 13054.0,
+          "end_bp": 14823.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "aspT"
+        },
+        {
+          "start_bp": 14856.0,
+          "end_bp": 16250.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "gadB"
+        },
+        {
+          "start_bp": 19700.0,
+          "end_bp": 20575.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 22045.0,
+          "end_bp": 23007.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intI"
+        },
+        {
+          "start_bp": 23051.0,
+          "end_bp": 23524.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 23538.0,
+          "end_bp": 24125.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 24127.0,
+          "end_bp": 24711.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 24748.0,
+          "end_bp": 26292.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "tyrR"
+        }
+      ]
+    },
+    {
+      "strain": "20-VB00007",
+      "species": "V. parahaemolyticus",
+      "group": "integron",
+      "size_label": "~138 kb (ctgs //)",
+      "track_spans": [
+        [
+          6320.0,
+          16250.0
+        ],
+        [
+          21812.0,
+          26772.0
+        ]
+      ],
+      "contig_breaks": [],
+      "break_range": [
+        16650.0,
+        19200.0
+      ],
+      "break_label": "",
+      "genes": [
+        {
+          "start_bp": 6461.0,
+          "end_bp": 7303.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 7320.0,
+          "end_bp": 8090.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 9042.0,
+          "end_bp": 9953.0,
+          "strand": "-",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 10185.0,
+          "end_bp": 11436.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": "IS3"
+        },
+        {
+          "start_bp": 11577.0,
+          "end_bp": 12474.0,
+          "strand": "-",
+          "cat": "transposase",
+          "label": "IS110"
+        },
+        {
+          "start_bp": 13054.0,
+          "end_bp": 14823.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "aspT"
+        },
+        {
+          "start_bp": 14856.0,
+          "end_bp": 16250.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "gadB"
+        },
+        {
+          "start_bp": 22047.0,
+          "end_bp": 23009.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "intI"
+        },
+        {
+          "start_bp": 23060.0,
+          "end_bp": 23533.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 23547.0,
+          "end_bp": 24134.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 24136.0,
+          "end_bp": 24720.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 24757.0,
+          "end_bp": 26301.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "tyrR"
+        }
+      ]
+    },
+    {
+      "strain": "PNUSAV000706",
+      "species": "V. alginolyticus",
+      "group": "phage_plasmid",
+      "size_label": "~36 kb",
+      "break_range": [
+        21350.0,
+        22850.0
+      ],
+      "break_label": "~12 kb",
+      "genes": [
+        {
+          "start_bp": -1231.0,
+          "end_bp": -170.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "lacI"
+        },
+        {
+          "start_bp": 203.0,
+          "end_bp": 3355.0,
+          "strand": "+",
+          "cat": "rm",
+          "label": ""
+        },
+        {
+          "start_bp": 3439.0,
+          "end_bp": 3658.0,
+          "strand": "-",
+          "cat": "integrase",
+          "label": ""
+        },
+        {
+          "start_bp": 3734.0,
+          "end_bp": 6961.0,
+          "strand": "-",
+          "cat": "rm",
+          "label": "hsdR"
+        },
+        {
+          "start_bp": 6958.0,
+          "end_bp": 8106.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 8119.0,
+          "end_bp": 9327.0,
+          "strand": "-",
+          "cat": "rm",
+          "label": "hsdS"
+        },
+        {
+          "start_bp": 9317.0,
+          "end_bp": 11020.0,
+          "strand": "-",
+          "cat": "rm",
+          "label": "hsdM"
+        },
+        {
+          "start_bp": 11130.0,
+          "end_bp": 11726.0,
+          "strand": "+",
+          "cat": "integrase",
+          "label": "int"
+        },
+        {
+          "start_bp": 11880.0,
+          "end_bp": 12842.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 13098.0,
+          "end_bp": 14150.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 14515.0,
+          "end_bp": 14952.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 15800.0,
+          "end_bp": 16450.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 16443.0,
+          "end_bp": 17195.0,
+          "strand": "+",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 17370.0,
+          "end_bp": 18281.0,
+          "strand": "-",
+          "cat": "dgc137",
+          "label": "dgc137"
+        },
+        {
+          "start_bp": 18619.0,
+          "end_bp": 19074.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 19234.0,
+          "end_bp": 19626.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 20441.0,
+          "end_bp": 21037.0,
+          "strand": "-",
+          "cat": "hypothetical",
+          "label": ""
+        },
+        {
+          "start_bp": 23140.0,
+          "end_bp": 24471.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": "fic"
+        },
+        {
+          "start_bp": 25451.0,
+          "end_bp": 25816.0,
+          "strand": "-",
+          "cat": "known_func",
+          "label": ""
+        },
+        {
+          "start_bp": 26292.0,
+          "end_bp": 26822.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "gnat"
+        }
+      ]
+    },
+    {
+      "group": "islet",
+      "strain": "TAP-3B",
+      "species": "Vibrio sp. (Chr II)",
+      "size_bp": 1768,
+      "site_sub": "tesB–trnL islet",
+      "is_ref": false,
+      "attL_bp": null,
+      "attR_bp": null,
+      "genes": [
+        {
+          "start_bp": 0.0,
+          "end_bp": 1643.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "tolC",
+          "lt": "AC3D28_16640"
+        },
+        {
+          "start_bp": 1643.0,
+          "end_bp": 1846.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16645"
+        },
+        {
+          "start_bp": 1859.0,
+          "end_bp": 2746.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16650"
+        },
+        {
+          "start_bp": 2766.0,
+          "end_bp": 3452.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16655"
+        },
+        {
+          "start_bp": 3445.0,
+          "end_bp": 4593.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16660"
+        },
+        {
+          "start_bp": 4810.0,
+          "end_bp": 5466.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16665"
+        },
+        {
+          "start_bp": 5540.0,
+          "end_bp": 6304.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "fnr",
+          "lt": "AC3D28_16670"
+        },
+        {
+          "start_bp": 6509.0,
+          "end_bp": 6961.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "tesB",
+          "lt": "AC3D28_16675"
+        },
+        {
+          "start_bp": 7203.0,
+          "end_bp": 8102.0,
+          "strand": "+",
+          "cat": "dgc137",
+          "label": "dgc137",
+          "lt": "AC3D28_16680"
+        },
+        {
+          "start_bp": 8208.0,
+          "end_bp": 8435.0,
+          "strand": "+",
+          "cat": "known_func",
+          "label": "",
+          "lt": "AC3D28_16685"
+        },
+        {
+          "start_bp": 8881.0,
+          "end_bp": 8964.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "tRNA-Leu",
+          "lt": "AC3D28_16690"
+        },
+        {
+          "start_bp": 8997.0,
+          "end_bp": 9629.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16695"
+        },
+        {
+          "start_bp": 9658.0,
+          "end_bp": 10902.0,
+          "strand": "-",
+          "cat": "anchor",
+          "label": "nqrB",
+          "lt": "AC3D28_16700"
+        },
+        {
+          "start_bp": 11067.0,
+          "end_bp": 12455.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "",
+          "lt": "AC3D28_16705"
+        },
+        {
+          "start_bp": 12467.0,
+          "end_bp": 13465.0,
+          "strand": "+",
+          "cat": "anchor",
+          "label": "cydB",
+          "lt": "AC3D28_16710"
+        }
+      ],
+      "size_label": "~1.8 kb"
+    }
+  ],
+  "synteny_pairs": [
+    {
+      "row_top": 0,
+      "row_bot": 1,
+      "strain_top": "LVP37",
+      "strain_bot": "YA00222090-VCH",
+      "ribbons": [
+        {
+          "x0t": -1105.0,
+          "x1t": -439.0,
+          "x0b": -1122.0,
+          "x1b": -409.0,
+          "pident": 72.51,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": -439.0,
+          "x1t": 134.5,
+          "x0b": -409.0,
+          "x1b": 130.4,
+          "pident": 73.07,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 266.0,
+          "x1t": 979.0,
+          "x0b": 254.0,
+          "x1b": 967.0,
+          "pident": 95.23,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 979.0,
+          "x1t": 1691.0,
+          "x0b": 967.0,
+          "x1b": 1679.0,
+          "pident": 99.44,
+          "alen": 712,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1690.0,
+          "x1t": 2341.0,
+          "x0b": 1679.0,
+          "x1b": 2330.0,
+          "pident": 98.77,
+          "alen": 651,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2341.0,
+          "x1t": 2990.0,
+          "x0b": 2330.0,
+          "x1b": 2980.0,
+          "pident": 98.92,
+          "alen": 650,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2990.0,
+          "x1t": 3641.0,
+          "x0b": 2980.0,
+          "x1b": 3631.0,
+          "pident": 97.54,
+          "alen": 651,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 3641.0,
+          "x1t": 4291.0,
+          "x0b": 3631.0,
+          "x1b": 4281.0,
+          "pident": 97.08,
+          "alen": 650,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4291.0,
+          "x1t": 4933.0,
+          "x0b": 4281.0,
+          "x1b": 4908.0,
+          "pident": 93.08,
+          "alen": 650,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 7423.0,
+          "x1t": 8097.0,
+          "x0b": 7950.0,
+          "x1b": 8624.0,
+          "pident": 96.14,
+          "alen": 674,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8097.0,
+          "x1t": 8770.0,
+          "x0b": 8624.0,
+          "x1b": 9297.0,
+          "pident": 96.14,
+          "alen": 673,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8770.0,
+          "x1t": 9438.0,
+          "x0b": 9297.0,
+          "x1b": 9966.0,
+          "pident": 74.48,
+          "alen": 674,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9438.0,
+          "x1t": 10109.0,
+          "x0b": 9966.0,
+          "x1b": 10634.0,
+          "pident": 89.6,
+          "alen": 673,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11460.0,
+          "x1t": 12045.0,
+          "x0b": 14602.0,
+          "x1b": 15187.0,
+          "pident": 78.12,
+          "alen": 585,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12045.0,
+          "x1t": 12629.0,
+          "x0b": 15187.0,
+          "x1b": 15771.0,
+          "pident": 74.14,
+          "alen": 584,
+          "strand_rel": "+"
+        }
+      ]
+    },
+    {
+      "row_top": 1,
+      "row_bot": 2,
+      "strain_top": "YA00222090-VCH",
+      "strain_bot": "ANC4-19",
+      "ribbons": [
+        {
+          "x0t": -1122.0,
+          "x1t": -410.0,
+          "x0b": -1135.1,
+          "x1b": -469.1,
+          "pident": 72.37,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": -410.0,
+          "x1t": 144.5,
+          "x0b": -469.1,
+          "x1b": 119.7,
+          "pident": 74.47,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 253.0,
+          "x1t": 966.0,
+          "x0b": 234.9,
+          "x1b": 947.9,
+          "pident": 99.72,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 966.0,
+          "x1t": 1679.0,
+          "x0b": 947.9,
+          "x1b": 1660.9,
+          "pident": 98.74,
+          "alen": 713,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1679.0,
+          "x1t": 2330.0,
+          "x0b": 1659.9,
+          "x1b": 2310.9,
+          "pident": 98.16,
+          "alen": 651,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2330.0,
+          "x1t": 2980.0,
+          "x0b": 2310.9,
+          "x1b": 2959.9,
+          "pident": 99.23,
+          "alen": 650,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2980.0,
+          "x1t": 3631.0,
+          "x0b": 2959.9,
+          "x1b": 3610.9,
+          "pident": 99.08,
+          "alen": 651,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 3631.0,
+          "x1t": 4281.0,
+          "x0b": 3610.9,
+          "x1b": 4260.9,
+          "pident": 99.69,
+          "alen": 650,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4281.0,
+          "x1t": 4908.0,
+          "x0b": 4260.9,
+          "x1b": 4910.9,
+          "pident": 95.85,
+          "alen": 650,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4906.0,
+          "x1t": 5586.0,
+          "x0b": 7141.9,
+          "x1b": 7821.9,
+          "pident": 99.71,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 5586.0,
+          "x1t": 6266.0,
+          "x0b": 7821.9,
+          "x1b": 8501.9,
+          "pident": 100.0,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6266.0,
+          "x1t": 6946.0,
+          "x0b": 8501.9,
+          "x1b": 9181.9,
+          "pident": 99.85,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6946.0,
+          "x1t": 7624.0,
+          "x0b": 9181.9,
+          "x1b": 9861.9,
+          "pident": 99.71,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 7624.0,
+          "x1t": 8156.2,
+          "x0b": 9861.9,
+          "x1b": 10392.5,
+          "pident": 99.56,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8304.0,
+          "x1t": 8984.0,
+          "x0b": 10539.9,
+          "x1b": 11219.9,
+          "pident": 99.71,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8984.0,
+          "x1t": 9664.0,
+          "x0b": 11219.9,
+          "x1b": 11899.9,
+          "pident": 99.71,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9664.0,
+          "x1t": 10344.0,
+          "x0b": 11899.9,
+          "x1b": 12579.9,
+          "pident": 100.0,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 10344.0,
+          "x1t": 11024.0,
+          "x0b": 12579.9,
+          "x1b": 13259.9,
+          "pident": 99.85,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11024.0,
+          "x1t": 11704.0,
+          "x0b": 13259.9,
+          "x1b": 13939.9,
+          "pident": 99.71,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11704.0,
+          "x1t": 12371.0,
+          "x0b": 13939.9,
+          "x1b": 14619.9,
+          "pident": 97.94,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12371.0,
+          "x1t": 13051.0,
+          "x0b": 14619.9,
+          "x1b": 15299.9,
+          "pident": 100.0,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 13051.0,
+          "x1t": 13731.0,
+          "x0b": 15299.9,
+          "x1b": 15979.9,
+          "pident": 99.85,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 13731.0,
+          "x1t": 14411.0,
+          "x0b": 15979.9,
+          "x1b": 16659.9,
+          "pident": 99.85,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14524.1,
+          "x1t": 15091.0,
+          "x0b": 16773.0,
+          "x1b": 17339.9,
+          "pident": 85.88,
+          "alen": 680,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15091.0,
+          "x1t": 15771.0,
+          "x0b": 17339.9,
+          "x1b": 18019.9,
+          "pident": 73.09,
+          "alen": 680,
+          "strand_rel": "+"
+        }
+      ]
+    },
+    {
+      "row_top": 2,
+      "row_bot": 3,
+      "strain_top": "ANC4-19",
+      "strain_bot": "SCSIO 43097",
+      "ribbons": [
+        {
+          "x0t": -1166.1,
+          "x1t": -475.1,
+          "x0b": -1152.5,
+          "x1b": -461.5,
+          "pident": 99.42,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": -475.1,
+          "x1t": 155.6,
+          "x0b": -461.5,
+          "x1b": 169.2,
+          "pident": 97.97,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 215.9,
+          "x1t": 906.9,
+          "x0b": 229.5,
+          "x1b": 920.5,
+          "pident": 99.86,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 906.9,
+          "x1t": 1596.9,
+          "x0b": 920.5,
+          "x1b": 1611.5,
+          "pident": 98.7,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1596.9,
+          "x1t": 2287.9,
+          "x0b": 1611.5,
+          "x1b": 2302.5,
+          "pident": 98.26,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2287.9,
+          "x1t": 2978.9,
+          "x0b": 2302.5,
+          "x1b": 2993.5,
+          "pident": 99.57,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2978.9,
+          "x1t": 3669.9,
+          "x0b": 2993.5,
+          "x1b": 3684.5,
+          "pident": 97.83,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 3669.9,
+          "x1t": 4360.9,
+          "x0b": 3684.5,
+          "x1b": 4375.5,
+          "pident": 98.12,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4360.9,
+          "x1t": 5051.9,
+          "x0b": 4375.5,
+          "x1b": 5058.5,
+          "pident": 97.11,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 5051.9,
+          "x1t": 5742.9,
+          "x0b": 5058.5,
+          "x1b": 5749.5,
+          "pident": 98.41,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 5742.9,
+          "x1t": 6433.9,
+          "x0b": 5749.5,
+          "x1b": 6440.5,
+          "pident": 99.13,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6433.9,
+          "x1t": 7124.9,
+          "x0b": 6440.5,
+          "x1b": 7131.5,
+          "pident": 97.83,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 7124.9,
+          "x1t": 7815.9,
+          "x0b": 7131.5,
+          "x1b": 7822.5,
+          "pident": 99.13,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 7815.9,
+          "x1t": 8506.9,
+          "x0b": 7822.5,
+          "x1b": 8513.5,
+          "pident": 97.54,
+          "alen": 691,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8621.9,
+          "x1t": 9348.9,
+          "x0b": 13444.5,
+          "x1b": 14171.5,
+          "pident": 94.36,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9348.9,
+          "x1t": 10075.9,
+          "x0b": 14171.5,
+          "x1b": 14895.5,
+          "pident": 95.05,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 10075.9,
+          "x1t": 10802.9,
+          "x0b": 14895.5,
+          "x1b": 15622.5,
+          "pident": 99.45,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 10802.9,
+          "x1t": 11529.9,
+          "x0b": 15622.5,
+          "x1b": 16349.5,
+          "pident": 99.59,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11529.9,
+          "x1t": 12256.9,
+          "x0b": 16349.5,
+          "x1b": 17076.5,
+          "pident": 99.04,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12256.9,
+          "x1t": 12782.1,
+          "x0b": 17076.5,
+          "x1b": 17601.7,
+          "pident": 99.72,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12983.9,
+          "x1t": 13709.9,
+          "x0b": 17803.5,
+          "x1b": 18529.5,
+          "pident": 99.72,
+          "alen": 726,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 13709.9,
+          "x1t": 14436.9,
+          "x0b": 18529.5,
+          "x1b": 19256.5,
+          "pident": 99.72,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14436.9,
+          "x1t": 15163.9,
+          "x0b": 19256.5,
+          "x1b": 19983.5,
+          "pident": 99.72,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15163.9,
+          "x1t": 15890.9,
+          "x0b": 19983.5,
+          "x1b": 20710.5,
+          "pident": 99.86,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15890.9,
+          "x1t": 16617.9,
+          "x0b": 20710.5,
+          "x1b": 21437.5,
+          "pident": 99.86,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 16807.5,
+          "x1t": 17344.9,
+          "x0b": 21627.1,
+          "x1b": 22164.5,
+          "pident": 99.86,
+          "alen": 727,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 17344.9,
+          "x1t": 18070.9,
+          "x0b": 22164.5,
+          "x1b": 22890.5,
+          "pident": 100.0,
+          "alen": 726,
+          "strand_rel": "+"
+        }
+      ]
+    },
+    {
+      "row_top": 3,
+      "row_bot": 4,
+      "strain_top": "SCSIO 43097",
+      "strain_bot": "HS-180-2",
+      "ribbons": [
+        {
+          "x0t": -1151.5,
+          "x1t": -412.5,
+          "x0b": -1167.7,
+          "x1b": -428.7,
+          "pident": 99.19,
+          "alen": 739,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": -412.5,
+          "x1t": 322.5,
+          "x0b": -428.7,
+          "x1b": 308.3,
+          "pident": 96.88,
+          "alen": 738,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 322.5,
+          "x1t": 1060.5,
+          "x0b": 308.3,
+          "x1b": 1046.3,
+          "pident": 99.05,
+          "alen": 738,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1060.5,
+          "x1t": 1795.5,
+          "x0b": 1046.3,
+          "x1b": 1784.3,
+          "pident": 96.35,
+          "alen": 739,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1795.5,
+          "x1t": 2533.5,
+          "x0b": 1784.3,
+          "x1b": 2515.3,
+          "pident": 97.02,
+          "alen": 738,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2533.5,
+          "x1t": 3270.5,
+          "x0b": 2515.3,
+          "x1b": 3252.3,
+          "pident": 98.37,
+          "alen": 738,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 3255.5,
+          "x1t": 3945.5,
+          "x0b": 8922.3,
+          "x1b": 9612.3,
+          "pident": 98.26,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 3945.5,
+          "x1t": 4635.5,
+          "x0b": 9612.3,
+          "x1b": 10302.3,
+          "pident": 99.28,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4635.5,
+          "x1t": 5325.5,
+          "x0b": 10302.3,
+          "x1b": 10992.3,
+          "pident": 96.52,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 5325.5,
+          "x1t": 6015.5,
+          "x0b": 10992.3,
+          "x1b": 11682.3,
+          "pident": 97.97,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6015.5,
+          "x1t": 6705.5,
+          "x0b": 11682.3,
+          "x1b": 12372.3,
+          "pident": 98.41,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6775.9,
+          "x1t": 7394.5,
+          "x0b": 12442.7,
+          "x1b": 13061.3,
+          "pident": 97.39,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 7394.5,
+          "x1t": 8084.5,
+          "x0b": 13061.3,
+          "x1b": 13751.3,
+          "pident": 98.26,
+          "alen": 690,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 13444.5,
+          "x1t": 14154.5,
+          "x0b": 21795.3,
+          "x1b": 22505.3,
+          "pident": 94.23,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14154.5,
+          "x1t": 14863.5,
+          "x0b": 22505.3,
+          "x1b": 23215.3,
+          "pident": 95.63,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14863.5,
+          "x1t": 15573.5,
+          "x0b": 23215.3,
+          "x1b": 23925.3,
+          "pident": 99.3,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15573.5,
+          "x1t": 16283.5,
+          "x0b": 23925.3,
+          "x1b": 24635.3,
+          "pident": 96.62,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 16283.5,
+          "x1t": 16991.5,
+          "x0b": 24635.3,
+          "x1b": 25342.3,
+          "pident": 91.83,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 16991.5,
+          "x1t": 17688.5,
+          "x0b": 25342.3,
+          "x1b": 26042.3,
+          "pident": 77.89,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 21670.5,
+          "x1t": 22280.5,
+          "x0b": 27398.3,
+          "x1b": 28008.3,
+          "pident": 95.9,
+          "alen": 610,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 22280.5,
+          "x1t": 22890.5,
+          "x0b": 28008.3,
+          "x1b": 28618.3,
+          "pident": 98.36,
+          "alen": 610,
+          "strand_rel": "+"
+        }
+      ]
+    },
+    {
+      "row_top": 4,
+      "row_bot": 5,
+      "strain_top": "HS-180-2",
+      "strain_bot": "B15",
+      "ribbons": [
+        {
+          "x0t": -91.7,
+          "x1t": 617.3,
+          "x0b": -60.0,
+          "x1b": 648.0,
+          "pident": 96.34,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 617.3,
+          "x1t": 1326.3,
+          "x0b": 648.0,
+          "x1b": 1357.0,
+          "pident": 99.44,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1452.7,
+          "x1t": 2035.3,
+          "x0b": 1483.4,
+          "x1b": 2066.0,
+          "pident": 99.44,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2035.3,
+          "x1t": 2744.3,
+          "x0b": 2066.0,
+          "x1b": 2775.0,
+          "pident": 99.86,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 2833.1,
+          "x1t": 3453.3,
+          "x0b": 2863.8,
+          "x1b": 3484.0,
+          "pident": 99.29,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 3453.3,
+          "x1t": 4163.3,
+          "x0b": 3484.0,
+          "x1b": 4194.0,
+          "pident": 99.15,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4163.3,
+          "x1t": 4872.3,
+          "x0b": 4194.0,
+          "x1b": 4903.0,
+          "pident": 99.44,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4872.3,
+          "x1t": 5581.3,
+          "x0b": 4903.0,
+          "x1b": 5612.0,
+          "pident": 99.72,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 5581.3,
+          "x1t": 6290.3,
+          "x0b": 5612.0,
+          "x1b": 6321.0,
+          "pident": 99.44,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6290.3,
+          "x1t": 6999.3,
+          "x0b": 6321.0,
+          "x1b": 7030.0,
+          "pident": 99.15,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6999.3,
+          "x1t": 7708.3,
+          "x0b": 7030.0,
+          "x1b": 7739.0,
+          "pident": 99.72,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 7708.3,
+          "x1t": 8418.3,
+          "x0b": 7739.0,
+          "x1b": 8449.0,
+          "pident": 99.86,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8418.3,
+          "x1t": 9127.3,
+          "x0b": 8449.0,
+          "x1b": 9158.0,
+          "pident": 99.44,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9127.3,
+          "x1t": 9836.3,
+          "x0b": 9158.0,
+          "x1b": 9867.0,
+          "pident": 99.86,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9836.3,
+          "x1t": 10545.3,
+          "x0b": 9867.0,
+          "x1b": 10576.0,
+          "pident": 99.58,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 10545.3,
+          "x1t": 11254.3,
+          "x0b": 10576.0,
+          "x1b": 11285.0,
+          "pident": 99.58,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11254.3,
+          "x1t": 11963.3,
+          "x0b": 11285.0,
+          "x1b": 11994.0,
+          "pident": 99.29,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11963.3,
+          "x1t": 12672.3,
+          "x0b": 11994.0,
+          "x1b": 12703.0,
+          "pident": 98.17,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12672.3,
+          "x1t": 13381.3,
+          "x0b": 12703.0,
+          "x1b": 13412.0,
+          "pident": 99.58,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 13381.3,
+          "x1t": 14090.3,
+          "x0b": 13412.0,
+          "x1b": 14121.0,
+          "pident": 94.92,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14090.3,
+          "x1t": 14799.3,
+          "x0b": 14121.0,
+          "x1b": 14830.0,
+          "pident": 96.19,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14799.3,
+          "x1t": 15508.3,
+          "x0b": 14830.0,
+          "x1b": 15539.0,
+          "pident": 91.68,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15508.3,
+          "x1t": 16217.3,
+          "x0b": 15539.0,
+          "x1b": 16248.0,
+          "pident": 90.41,
+          "alen": 709,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 17549.7,
+          "x1t": 18107.3,
+          "x0b": 17568.4,
+          "x1b": 18126.0,
+          "pident": 97.34,
+          "alen": 715,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 18107.3,
+          "x1t": 18822.3,
+          "x0b": 18126.0,
+          "x1b": 18841.0,
+          "pident": 97.62,
+          "alen": 715,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 18822.3,
+          "x1t": 19536.3,
+          "x0b": 18841.0,
+          "x1b": 19555.0,
+          "pident": 92.86,
+          "alen": 714,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 19536.3,
+          "x1t": 20251.3,
+          "x0b": 19555.0,
+          "x1b": 20270.0,
+          "pident": 92.87,
+          "alen": 715,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 20251.3,
+          "x1t": 20966.3,
+          "x0b": 20270.0,
+          "x1b": 20985.0,
+          "pident": 97.06,
+          "alen": 715,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 20966.3,
+          "x1t": 21680.3,
+          "x0b": 20985.0,
+          "x1b": 21699.0,
+          "pident": 98.6,
+          "alen": 714,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 21795.3,
+          "x1t": 22503.3,
+          "x0b": 26642.0,
+          "x1b": 27353.0,
+          "pident": 95.22,
+          "alen": 711,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 22503.3,
+          "x1t": 23213.3,
+          "x0b": 27353.0,
+          "x1b": 28063.0,
+          "pident": 96.06,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 23213.3,
+          "x1t": 23923.3,
+          "x0b": 28063.0,
+          "x1b": 28773.0,
+          "pident": 99.72,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 23923.3,
+          "x1t": 24634.3,
+          "x0b": 28773.0,
+          "x1b": 29484.0,
+          "pident": 98.87,
+          "alen": 711,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 24634.3,
+          "x1t": 25343.3,
+          "x0b": 29484.0,
+          "x1b": 30194.0,
+          "pident": 98.31,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 25343.3,
+          "x1t": 26027.5,
+          "x0b": 30194.0,
+          "x1b": 30889.0,
+          "pident": 90.14,
+          "alen": 710,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 27398.3,
+          "x1t": 28008.3,
+          "x0b": 34885.0,
+          "x1b": 35495.0,
+          "pident": 96.07,
+          "alen": 610,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 28008.3,
+          "x1t": 28617.3,
+          "x0b": 35495.0,
+          "x1b": 36104.0,
+          "pident": 98.36,
+          "alen": 609,
+          "strand_rel": "+"
+        }
+      ]
+    },
+    {
+      "row_top": 6,
+      "row_bot": 7,
+      "strain_top": "6AT-2",
+      "strain_bot": "PHLUSAVBR00073",
+      "ribbons": [
+        {
+          "x0t": 375.0,
+          "x1t": 772.0,
+          "x0b": 123.0,
+          "x1b": 520.0,
+          "pident": 92.45,
+          "alen": 649,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 772.0,
+          "x1t": 1421.0,
+          "x0b": 520.0,
+          "x1b": 1169.0,
+          "pident": 88.75,
+          "alen": 649,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 1421.0,
+          "x1t": 2069.0,
+          "x0b": 1169.0,
+          "x1b": 1817.0,
+          "pident": 84.72,
+          "alen": 648,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 6121.0,
+          "x1t": 7125.0,
+          "x0b": 1979.0,
+          "x1b": 2984.0,
+          "pident": 71.33,
+          "alen": 1008,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8509.0,
+          "x1t": 9144.0,
+          "x0b": 3268.0,
+          "x1b": 3901.0,
+          "pident": 87.13,
+          "alen": 637,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9144.0,
+          "x1t": 9779.0,
+          "x0b": 3901.0,
+          "x1b": 4535.0,
+          "pident": 87.13,
+          "alen": 637,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9779.0,
+          "x1t": 10416.0,
+          "x0b": 4535.0,
+          "x1b": 5172.0,
+          "pident": 89.64,
+          "alen": 637,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 10416.0,
+          "x1t": 11051.0,
+          "x0b": 5172.0,
+          "x1b": 5807.0,
+          "pident": 87.42,
+          "alen": 636,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11247.0,
+          "x1t": 11693.0,
+          "x0b": 6018.0,
+          "x1b": 6464.0,
+          "pident": 77.95,
+          "alen": 449,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12003.0,
+          "x1t": 12434.0,
+          "x0b": 6749.0,
+          "x1b": 7181.0,
+          "pident": 94.21,
+          "alen": 432,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15169.0,
+          "x1t": 15887.0,
+          "x0b": 15383.0,
+          "x1b": 16103.0,
+          "pident": 97.78,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15887.0,
+          "x1t": 16607.0,
+          "x0b": 16103.0,
+          "x1b": 16823.0,
+          "pident": 97.92,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 16607.0,
+          "x1t": 17326.0,
+          "x0b": 16823.0,
+          "x1b": 17542.0,
+          "pident": 99.86,
+          "alen": 719,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 17326.0,
+          "x1t": 18046.0,
+          "x0b": 17542.0,
+          "x1b": 18262.0,
+          "pident": 99.86,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 18046.0,
+          "x1t": 18766.0,
+          "x0b": 18262.0,
+          "x1b": 18982.0,
+          "pident": 99.86,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 18766.0,
+          "x1t": 19485.0,
+          "x0b": 18982.0,
+          "x1b": 19700.0,
+          "pident": 98.89,
+          "alen": 719,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 19485.0,
+          "x1t": 20205.0,
+          "x0b": 19700.0,
+          "x1b": 20420.0,
+          "pident": 99.72,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 20205.0,
+          "x1t": 20925.0,
+          "x0b": 20420.0,
+          "x1b": 21140.0,
+          "pident": 99.58,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 20925.0,
+          "x1t": 21644.0,
+          "x0b": 21140.0,
+          "x1b": 21859.0,
+          "pident": 99.44,
+          "alen": 719,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 21644.0,
+          "x1t": 22364.0,
+          "x0b": 21859.0,
+          "x1b": 22579.0,
+          "pident": 98.89,
+          "alen": 720,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 22364.0,
+          "x1t": 23082.0,
+          "x0b": 22579.0,
+          "x1b": 23298.0,
+          "pident": 99.03,
+          "alen": 719,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 28485.0,
+          "x1t": 29145.0,
+          "x0b": 28500.0,
+          "x1b": 29160.0,
+          "pident": 99.55,
+          "alen": 660,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 29145.0,
+          "x1t": 29805.0,
+          "x0b": 29160.0,
+          "x1b": 29820.0,
+          "pident": 99.39,
+          "alen": 660,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 29805.0,
+          "x1t": 30465.0,
+          "x0b": 29820.0,
+          "x1b": 30480.0,
+          "pident": 98.48,
+          "alen": 660,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 30465.0,
+          "x1t": 31125.0,
+          "x0b": 30480.0,
+          "x1b": 31140.0,
+          "pident": 96.36,
+          "alen": 660,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 31125.0,
+          "x1t": 31784.0,
+          "x0b": 31140.0,
+          "x1b": 31799.0,
+          "pident": 96.21,
+          "alen": 659,
+          "strand_rel": "+"
+        }
+      ]
+    },
+    {
+      "row_top": 8,
+      "row_bot": 9,
+      "strain_top": "K01M1",
+      "strain_bot": "20-VB00007",
+      "ribbons": [
+        {
+          "x0t": 4132.0,
+          "x1t": 4719.0,
+          "x0b": 6427.0,
+          "x1b": 7014.0,
+          "pident": 90.29,
+          "alen": 587,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 4719.0,
+          "x1t": 5306.0,
+          "x0b": 7014.0,
+          "x1b": 7597.0,
+          "pident": 90.63,
+          "alen": 587,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 5306.0,
+          "x1t": 5892.0,
+          "x0b": 7597.0,
+          "x1b": 8183.0,
+          "pident": 92.15,
+          "alen": 586,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8179.0,
+          "x1t": 8924.0,
+          "x0b": 8180.0,
+          "x1b": 8924.0,
+          "pident": 99.6,
+          "alen": 745,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 8924.0,
+          "x1t": 9668.0,
+          "x0b": 8924.0,
+          "x1b": 9668.0,
+          "pident": 99.73,
+          "alen": 744,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 9668.0,
+          "x1t": 10413.0,
+          "x0b": 9668.0,
+          "x1b": 10413.0,
+          "pident": 99.46,
+          "alen": 745,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 10413.0,
+          "x1t": 11157.0,
+          "x0b": 10413.0,
+          "x1b": 11157.0,
+          "pident": 99.87,
+          "alen": 744,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11157.0,
+          "x1t": 11901.0,
+          "x0b": 11157.0,
+          "x1b": 11902.0,
+          "pident": 99.6,
+          "alen": 745,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 11901.0,
+          "x1t": 12640.0,
+          "x0b": 11902.0,
+          "x1b": 12646.0,
+          "pident": 99.06,
+          "alen": 744,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 12640.0,
+          "x1t": 13384.0,
+          "x0b": 12646.0,
+          "x1b": 13390.0,
+          "pident": 99.6,
+          "alen": 744,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 13630.0,
+          "x1t": 14154.0,
+          "x0b": 13630.0,
+          "x1b": 14154.0,
+          "pident": 100.0,
+          "alen": 524,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 14197.0,
+          "x1t": 15198.0,
+          "x0b": 14197.0,
+          "x1b": 15198.0,
+          "pident": 100.0,
+          "alen": 1001,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 15453.0,
+          "x1t": 16251.0,
+          "x0b": 15453.0,
+          "x1b": 16251.0,
+          "pident": 99.75,
+          "alen": 798,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 21812.0,
+          "x1t": 22475.0,
+          "x0b": 21812.0,
+          "x1b": 22477.0,
+          "pident": 75.19,
+          "alen": 665,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 22475.0,
+          "x1t": 23131.0,
+          "x0b": 22477.0,
+          "x1b": 23140.0,
+          "pident": 76.66,
+          "alen": 664,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 23131.0,
+          "x1t": 23796.0,
+          "x0b": 23140.0,
+          "x1b": 23805.0,
+          "pident": 88.12,
+          "alen": 665,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 23796.0,
+          "x1t": 24460.0,
+          "x0b": 23805.0,
+          "x1b": 24469.0,
+          "pident": 81.63,
+          "alen": 664,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 24460.0,
+          "x1t": 25122.0,
+          "x0b": 24469.0,
+          "x1b": 25131.0,
+          "pident": 78.2,
+          "alen": 665,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 25122.0,
+          "x1t": 25786.0,
+          "x0b": 25131.0,
+          "x1b": 25795.0,
+          "pident": 82.23,
+          "alen": 664,
+          "strand_rel": "+"
+        },
+        {
+          "x0t": 25786.0,
+          "x1t": 26450.0,
+          "x0b": 25795.0,
+          "x1b": 26459.0,
+          "pident": 87.05,
+          "alen": 664,
+          "strand_rel": "+"
+        }
+      ]
+    }
+  ]
+}
